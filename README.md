@@ -39,6 +39,7 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 
 - [publish](https://github.com/Thurbeen/publish) — Gates committed work — adversarial review, tests, lint, docs — before it pushes and opens the change request
 - [thurview](https://github.com/Thurbeen/thurview) — Your agent reviews an opened pull or merge request on the forge and keeps that review current until it merges (TypeScript)
+- [thurstack](https://github.com/Thurbeen/thurstack) — Software-factory skills for coding agents: a ticket, alert or request through refine, build, review, merge and release, with a Fleet plugin that runs them as Tasks (TypeScript)
 
 #### 🧰 More at Thurbeen
 
