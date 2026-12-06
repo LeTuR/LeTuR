@@ -20,7 +20,11 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 
 #### 🧩 thurbox mods
 
-- [thurbox-info-panel](https://github.com/Thurbeen/thurbox-info-panel) — Session, git, agent, account quota and system readouts beside the terminal (Lua)
+- [thurbox-info-panel](https://github.com/Thurbeen/thurbox-info-panel) — Session, git, agent, account quota and system readouts beside the terminal, as framed cards (Lua)
+- [thurbox-status-cards](https://github.com/Thurbeen/thurbox-status-cards) — The session column as cards grouped by what needs you, with the tree one key away (Lua)
+- [thurbox-modeline](https://github.com/Thurbeen/thurbox-modeline) — One row: place, branch, diff, session states, agent, machine load and a clock (Lua)
+- [thurbox-mission-control](https://github.com/Thurbeen/thurbox-mission-control) — Every session as a live tile on `alt+o`, in three layouts (Lua)
+- [thurbox-zen-rail](https://github.com/Thurbeen/thurbox-zen-rail) — Swaps the hidden session list for a rail of status dots: peek at a session, jump to the one that needs you (Lua)
 - [thurbox-code-review](https://github.com/Thurbeen/thurbox-code-review) — A Review tab: the session's diff against its base branch, with notes sent to the agent (Lua)
 - [thurbox-auto-continue](https://github.com/Thurbeen/thurbox-auto-continue) — Waits out a Claude Code usage limit, then types `continue`, once; no LLM involved (Rust)
 - [thurbox-fleetlens](https://github.com/Thurbeen/thurbox-fleetlens) — Fleet Lens: browse Fleet v3 resources, Tasks first, in one keyboard-first float (Lua)
@@ -40,6 +44,7 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 - [publish](https://github.com/Thurbeen/publish) — Gates committed work — adversarial review, tests, lint, docs — before it pushes and opens the change request
 - [thurview](https://github.com/Thurbeen/thurview) — Your agent reviews an opened pull or merge request on the forge and keeps that review current until it merges (TypeScript)
 - [thurstack](https://github.com/Thurbeen/thurstack) — Software-factory skills for coding agents: a ticket, alert or request through refine, build, review, merge and release, with a Fleet plugin that runs them as Tasks (TypeScript)
+- [agent-playbooks](https://github.com/Thurbeen/agent-playbooks) — An engine-neutral format for multi-stage agent flows: the skill each stage runs, the outputs passed between runs and the gates (Python)
 
 #### 🧰 More at Thurbeen
 
