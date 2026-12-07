@@ -25,10 +25,10 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 - [thurbox-modeline](https://github.com/Thurbeen/thurbox-modeline) — One row: place, branch, diff, session states, agent, machine load and a clock (Lua)
 - [thurbox-mission-control](https://github.com/Thurbeen/thurbox-mission-control) — Every session as a live tile on `alt+o`, in three layouts (Lua)
 - [thurbox-zen-rail](https://github.com/Thurbeen/thurbox-zen-rail) — Swaps the hidden session list for a rail of status dots: peek at a session, jump to the one that needs you (Lua)
-- [thurbox-code-review](https://github.com/Thurbeen/thurbox-code-review) — A Review tab: the session's diff against its base branch, with notes sent to the agent (Lua)
+- [thurbox-code-review](https://github.com/Thurbeen/thurbox-code-review) — A review pane on `F7`: the session's diff against its base branch, with notes sent to the agent (Lua)
 - [thurbox-auto-continue](https://github.com/Thurbeen/thurbox-auto-continue) — Waits out a Claude Code usage limit, then types `continue`, once; no LLM involved (Rust)
 - [thurbox-fleetlens](https://github.com/Thurbeen/thurbox-fleetlens) — Fleet Lens: browse Fleet v3 resources, Tasks first, in one keyboard-first float (Lua)
-- [thurbox-doom](https://github.com/Thurbeen/thurbox-doom) — DOOM's engine and WADs behind a Doom tab in the agent pane, because it had to be done (C)
+- [thurbox-doom](https://github.com/Thurbeen/thurbox-doom) — DOOM's engine and WADs in a pane of their own on `F5`, because it had to be done (C)
 
 #### 🛰️ Fleet
 
