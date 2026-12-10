@@ -27,6 +27,7 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 - [thurbox-zen-rail](https://github.com/Thurbeen/thurbox-zen-rail) — Swaps the hidden session list for a rail of status dots: peek at a session, jump to the one that needs you (Lua)
 - [thurbox-code-review](https://github.com/Thurbeen/thurbox-code-review) — A review pane on `F7`: the session's diff against its base branch, with notes sent to the agent (Lua)
 - [thurbox-my-prs](https://github.com/Thurbeen/thurbox-my-prs) — The open pull and merge requests you authored, on every GitHub, GitLab and Azure DevOps host you are logged into, grouped by what each waits on (Python)
+- [thurbox-contributions](https://github.com/Thurbeen/thurbox-contributions) — Your contributions across GitHub and GitLab: today, this week, the last 12 months and a daily heatmap of the year (Python)
 - [thurbox-claude-accounts](https://github.com/Thurbeen/thurbox-claude-accounts) — Several Claude Code accounts: login and quota per account, a session on the one you choose, and moving a session between them (Python)
 - [thurbox-fleetlens](https://github.com/Thurbeen/thurbox-fleetlens) — Fleet Lens: browse Fleet v3 resources, Tasks first, in one keyboard-first float (Lua)
 - [thurbox-doom](https://github.com/Thurbeen/thurbox-doom) — DOOM's engine and WADs in a pane of their own on `F5`, because it had to be done (C)
