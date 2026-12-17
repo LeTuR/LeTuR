@@ -51,7 +51,7 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 #### 🧰 More at Thurbeen
 
 - [gdcruiser](https://github.com/Thurbeen/gdcruiser) — Static dependency analyzer and architecture-rule checker for Godot projects (Python)
-- [assetgen](https://github.com/Thurbeen/assetgen) — A text prompt or a concept image to a game-ready low-poly 3D model, on one local GPU with open weights only (Python)
+- [assetgen](https://github.com/Thurbeen/assetgen) — A text prompt or a concept image to a game-ready low-poly 3D model, on one local GPU with open weights only (TypeScript)
 
 #### 💼 Personal projects
 
