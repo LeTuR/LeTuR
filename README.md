@@ -35,7 +35,7 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 #### 🛰️ Fleet
 
 - [Fleet](https://github.com/Thurbeen/thurbox/tree/main/docs/fleet) — The engine under thurbox, shipped with it: declare Tasks, controllers run one agent session per brief and record the result (Rust)
-- [vega](https://github.com/Thurbeen/vega) — VEGA, a Mission Control for Fleet: it dispatches and follows, worker Tasks do the work
+- [vega](https://github.com/Thurbeen/vega) — VEGA, a Mission Control for Fleet: it dispatches and follows, worker Tasks do the work (Rust)
 - [herdr-fleetlens](https://github.com/Thurbeen/herdr-fleetlens) — Fleet Lens for the Herdr app: every Fleet resource kind in one float, with Herdr's live sessions on top (JavaScript)
 - [fleet-reviewer](https://github.com/Thurbeen/fleet-reviewer) — Deprecated in favour of thurstack, whose Fleet plugin starts the same review Tasks (TypeScript)
 - [fleet-factory](https://github.com/Thurbeen/fleet-factory) — Software factory on Fleet: ticket board to production and back, as infrastructure as code (TypeScript)
@@ -51,7 +51,7 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 #### 🧰 More at Thurbeen
 
 - [gdcruiser](https://github.com/Thurbeen/gdcruiser) — Static dependency analyzer and architecture-rule checker for Godot projects (Python)
-- [assetsmith](https://github.com/Thurbeen/assetsmith) — A text prompt or a concept image to a game-ready low-poly 3D model, on one local GPU with open weights only (TypeScript)
+- [thurcast](https://github.com/Thurbeen/thurcast) — A workshop for game assets on your computer: ask your coding agent, approve the picture, get a 3D model you can use (TypeScript)
 
 #### 💼 Personal projects
 
@@ -61,5 +61,5 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 ---
 
 <p align="center">
-  🌐 <a href="https://arthur.thurbeen.eu">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/arthur-cesar%C3%A9-herriau-a4a017153/">LinkedIn</a>
+  🌐 <a href="https://letur.github.io/portfolio/">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/arthur-cesar%C3%A9-herriau-a4a017153/">LinkedIn</a>
 </p>
